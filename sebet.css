@@ -1,0 +1,150 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f5f5f5;
+}
+
+header {
+  background: #fff;
+  padding: 15px 0;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.header__container {
+  width: 90%;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#txtTrendyol {
+  color: #f27a1a;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.header__middle {
+  display: flex;
+  align-items: center;
+  width: 40%;
+  position: relative;
+}
+
+.header__middle input {
+  width: 100%;
+  padding: 10px 40px 10px 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.header__middle i {
+  position: absolute;
+  right: 12px;
+  color: #666;
+}
+
+.header__right ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+.header__right a {
+  text-decoration: none;
+  color: #4d4d4d;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.header__right a:hover {
+  color: #f27a1a;
+}
+
+.main__fav__div__image {
+  width: 100%;
+  max-width: 680px;
+  margin: 25px auto;
+
+  display: flex;
+  align-items: center;
+  gap: 20px;
+
+  padding: 18px;
+  background: #fff;
+
+  border: 1px solid #e3e3e3;
+  border-radius: 14px;
+
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.div__image {
+  width: 120px;
+  height: 120px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  background: #fafafa;
+  padding: 10px;
+}
+
+.div__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.div__text {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.div__text p {
+  margin: 0;
+}
+
+.div__text p:nth-child(1) {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.div__text p:nth-child(2) {
+  font-size: 15px;
+  color: #666;
+}
+
+.div__text p:nth-child(3) {
+  font-size: 18px;
+  font-weight: 700;
+  color: rgb(231, 135, 45);
+}
+
+.removeBasketBtn {
+  margin-top: 10px;
+  padding: 8px 14px;
+
+  border: none;
+  border-radius: 8px;
+
+  background: #ff4d4d;
+  color: white;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.removeBasketBtn:hover {
+  background: #db3b3b;
+}

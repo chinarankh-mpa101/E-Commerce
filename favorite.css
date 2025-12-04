@@ -1,0 +1,118 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+.header__container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: rgb(247, 245, 245);
+    padding: 25px;
+
+
+    div {
+        display: flex;
+        justify-content: space-between;
+        gap: 30px;
+    }
+
+    .header__middle {
+        width: 700px;
+        display: flex;
+        justify-content: center;
+        background: #efefef;
+        border-radius: 30px;
+        padding: 8px 15px;
+        gap: 10px; 
+
+        .input-field {
+            width: 100%;
+            background: transparent;
+            border: none;
+            outline: none;
+            font-size: 14px;
+
+        }
+
+        .fa-magnifying-glass {
+            color: rgb(231, 135, 45);
+            border: none;
+
+            .fa-magnifying-glass:hover {}
+        }
+    }
+
+
+    .header__right ul {
+        display: flex;
+        gap: 25px;
+    }
+
+    .header__right ul li {
+        list-style: none;
+    }
+
+    .header__right ul a {
+        text-decoration: none;
+        color: #4d4d4d;
+        font-size: 15px;
+        font-weight: 500;
+    }
+
+    .header__right ul a:hover {
+        color: #ff7f00;
+        transition: .2s;
+    }
+
+
+
+
+}
+
+.main__fav__div__image {
+    width: 100%;
+    max-width: 700px;
+    margin: 40px auto;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    background-color: #fff;
+}
+
+.div__image img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.div__text {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+#txtFavName {
+    font-size: 20px;
+    font-weight: 600;
+    color: #333;
+}
+
+#txtFavCategori {
+    font-size: 16px;
+    color: #666;
+}
+
+#txtFavPrice {
+    font-size: 18px;
+    font-weight: 700;
+    color: rgb(231, 135, 45);
+}
+
